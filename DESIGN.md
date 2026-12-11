@@ -3,22 +3,22 @@
 > Remplacez chaque « À compléter » par vos choix. Copilot s'en sert : plus c'est précis, plus le résultat vous ressemblera.
 
 ## Pour Inès
-- Ce qu'elle doit trouver en premier : À compléter
-- Ce qu'elle doit pouvoir faire ensuite : À compléter
+- Ce qu'elle doit trouver en premier : Horaires de l'atelier
+- Ce qu'elle doit pouvoir faire ensuite : Voir les Tarifs
 
 ## Couleurs
-- Texte : À compléter (code hexadécimal, par exemple #1A1A1A)
-- Fond : À compléter
-- Accent (liens, boutons) : À compléter
+- Texte : 0000FF (code hexadécimal, par exemple #1A1A1A)
+- Fond : FFFFFF
+- Accent (liens, boutons) : souligner
 
 ## Typographie
-- Police : À compléter
-- Taille minimale du texte : À compléter
+- Police : Text Input
+- Taille minimale du texte : Le texte de grande taille est défini comme étant de 14 points (généralement 18,66 px) et en gras ou plus, ou de 18 points (généralement 24 px) ou plus.
 
 ## Ton
-- Tutoiement ou vouvoiement, style des phrases : À compléter
+- Tutoiement ou vouvoiement, style des phrases : vouvoiement
 
 ## Ordre de la page d'accueil
-1. À compléter
-2. À compléter
-3. À compléter
+1. Home
+2. Resources
+3. Contrast Checker
